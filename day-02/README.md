@@ -1,10 +1,10 @@
 # Day 2: Data with pandas
 
-What I built: ...
+What I built: A Python script using Pandas to explore and analyze student data.
 
-What it printed: ...
+What it printed: Dataset details, missing values, pass count, and branch-wise average scores.
 
-What I learned: ...
+What I learned: CSV handling, data exploration, filtering, grouping, and basic data analysis using Pandas.
 
 ![output](output_day2.png)
 
