@@ -1,10 +1,10 @@
 # Day 3: Your first ML model
 
-What I built: ...
+What I built: Created my first Decision Tree ML model using the Iris dataset.
 
-What it printed: ...
+What it printed: Model accuracy and predicted flower class.
 
-What I learned: ...
+What I learned: Basics of data splitting, model training, prediction, and accuracy evaluation.
 
 ![output](output_day3.png)
 
