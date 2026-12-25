@@ -1,10 +1,10 @@
 # Day 4: Is my model good? Evaluate it
 
-What I built: ...
+What I built: Evaluated a Decision Tree model using the Iris dataset.
 
-What it printed: ...
+What it printed: Confusion Matrix, Classification Report, and Accuracy.
 
-What I learned: ...
+What I learned: Model evaluation, precision, recall, F1-score, and overfitting.
 
 ![output](output_day4.png)
 
