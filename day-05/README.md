@@ -1,10 +1,12 @@
 # Day 5: Save, load and explain your model
 
-What I built: ...
+What I built: Trained a Decision Tree model using the Iris dataset and saved it using Joblib.
 
-What it printed: ...
+What it printed: Loaded the saved model, predicted flower species for sample measurements, and displayed feature importance.
 
-What I learned: ...
+What I learned:  How to save and reuse trained ML models, make predictions, and understand which features influence model decisions.
+
+
 
 ![output](output_day5.png)
 
