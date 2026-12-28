@@ -1,10 +1,12 @@
 # Day 6: Spam or not? Text classification
 
-What I built: ...
+What I built: SMS spam detection using TF-IDF and Naive Bayes.
 
-What it printed: ...
+What it printed: Model accuracy, confusion matrix, and sample predictions.
 
-What I learned: ...
+What I learned: Basics of text classification and machine learning model evaluation.
+
+
 
 ![output](output_day6.png)
 
