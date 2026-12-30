@@ -1,10 +1,13 @@
 # Day 7: Ready-made AI with Hugging Face
 
-What I built: ...
+What I built: Created a sentiment analysis program using Hugging Face's pretrained DistilBERT model to analyse 5 college canteen reviews.
 
-What it printed: ...
+What it printed: Displayed each review with its predicted sentiment (positive or negative) and confidence score. Saved all results into day-07/results.csv.
 
-What I learned: ...
+What I learned: - How to use Hugging Face's pipeline() for ready-made AI models.
+- How pretrained models perform sentiment analysis without training from scratch.
+- How to process multiple text reviews.
+- How to export AI predictions into a CSV file.
 
 ![output](output_day7.png)
 
