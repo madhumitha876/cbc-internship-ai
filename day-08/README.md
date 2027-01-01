@@ -1,10 +1,10 @@
 # Day 8: Prompting basics
 
-What I built: ...
+What I built:  Created three prompts for summarisation, JSON extraction, and simple explanations.
 
-What it printed: ...
+What it printed: Saved 3 prompts and successfully validated a JSON response.
 
-What I learned: ...
+What I learned:  Prompt structure, zero-shot vs few-shot prompting, and JSON validation using Python.
 
 ![output](output_day8.png)
 
